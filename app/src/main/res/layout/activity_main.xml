@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Multi Analyzer"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Number Input -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter a Number:"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g. 10"
+        android:inputType="number"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Analyze Number Button -->
+    <Button
+        android:id="@+id/btnAnalyzeNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Analyze Number"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Text Input -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter Text:"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g. Hello World"
+        android:inputType="text"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Analyze Text Button -->
+    <Button
+        android:id="@+id/btnAnalyzeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Analyze Text"
+        android:textSize="18sp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Result Display Area -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp" />
+
+    </ScrollView>
+
+</LinearLayout>
